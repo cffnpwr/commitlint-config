@@ -7,7 +7,7 @@
       "devDependencies": {
         "@cffnpwr/eslint-config": "2.1.0",
         "@cffnpwr/tsconfig": "1.0.0",
-        "@commitlint/types": "21.2.3",
+        "@commitlint/types": "21.3.0",
         "@types/bun": "1.4.5",
         "@typescript-eslint/parser": "8.74.0",
         "eslint": "10.16.0",
@@ -60,7 +60,7 @@
 
     "@cffnpwr/tsconfig": ["@cffnpwr/tsconfig@1.0.0", "", {}, "sha512-tZMQ89j0F8YqG97h0XwPcdZyOe8ipO6VfnrUIkwp7PYaNJ7xnu9wgSUr4qYbCbxWjNDJx2wpymh0vjaeYiCCKA=="],
 
-    "@commitlint/types": ["@commitlint/types@21.2.3", "", { "dependencies": { "conventional-commits-parser": "^7.0.0", "picocolors": "^1.1.1" } }, "sha512-sGEA473TlCvhCGNoTBY9OXZVWdscIXdGt0dm8EpB+2MRfmt8LNh/X56P/T3nCtEB+eH5qGEa3odphSAoUxSfSQ=="],
+    "@commitlint/types": ["@commitlint/types@21.3.0", "", { "dependencies": { "conventional-commits-parser": "^7.0.0", "picocolors": "^1.1.1" } }, "sha512-3tg5Ea8vNvA1a1oBoyTcRXNJwVWZec9LBxud8XYmljNeYtya2ZToaGUyFlAfctiHIHDmf1Ijq5F8zXmnEY9r2w=="],
 
     "@dual-bundle/import-meta-resolve": ["@dual-bundle/import-meta-resolve@4.2.1", "", {}, "sha512-id+7YRUgoUX6CgV0DtuhirQWodeeA7Lf4i2x71JS/vtA5pRb/hIGWlw+G6MeXvsM+MXrz0VAydTGElX1rAfgPg=="],
 
